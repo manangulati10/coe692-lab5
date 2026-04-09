@@ -1,0 +1,8 @@
+ParcelBackend/persistence/Parcel_CRUD.class
+ParcelBackend/business/ParcelBusiness.class
+ParcelBackend/endpoint/ParcelResource.class
+ParcelBackend/persistence/DBConnection.class
+ParcelBackend/endpoint/ParcelRestApplication.class
+ParcelBackend/business/Messaging.class
+ParcelBackend/helper/ParcelInfo.class
+ParcelBackend/helper/ParcelsXML.class

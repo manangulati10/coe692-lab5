@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Max Apartments - Login</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000000;
+        }
+        .login-box {
+            width: 340px;
+            border: 2px solid #000;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 6px;
+        }
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 18px;
+            border: 1px solid #000;
+            font-size: 14px;
+            background-color: #fff;
+            color: #000;
+        }
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #0000FF;
+            color: #fff;
+            border: none;
+            font-size: 15px;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #333;
+        }
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.6;
+            border-top: 1px solid #000;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="login-box">
+    <h2>Max Apartments</h2>
+    <form action="LoginServlet" method="post">
+        <label>User ID</label>
+        <input type="text" name="userid" required>
+        <label>Password</label>
+        <input type="password" name="password" required>
+        <input type="submit" value="LOGIN">
+    </form>
+    <div class="footer">
+        <p><strong>Max Apartments Pvt Ltd</strong></p>
+        <p>77 Mutual St</p>
+        <p>Contact: 1-(888)-(9999)</p>
+        <p>Email: maxapartments.ca</p>
+    </div>
+</div>
+</body>
+</html>

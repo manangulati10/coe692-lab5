@@ -1,0 +1,8 @@
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/persistence/Parcel_CRUD.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/helper/ParcelInfo.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/business/Messaging.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/helper/ParcelsXML.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/business/ParcelBusiness.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/endpoint/ParcelRestApplication.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/endpoint/ParcelResource.java
+/home/student/Desktop/lab3/ParcelBackend/src/main/java/ParcelBackend/persistence/DBConnection.java
